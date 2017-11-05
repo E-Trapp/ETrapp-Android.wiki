@@ -1,1 +1,1 @@
-![Navigation schema](https://docs.google.com/drawings/d/e/2PACX-1vQHIPer4Kdbhk04q4ZazNbyPyhQWLmYCUPbqSKUQ0x-gED7HaA3F5b8OYsBfCSuy6fDlfSTcfxjNO9s/pub?w=960&amp;h=720")
+![Navigation schema](https://docs.google.com/drawings/d/e/2PACX-1vQHIPer4Kdbhk04q4ZazNbyPyhQWLmYCUPbqSKUQ0x-gED7HaA3F5b8OYsBfCSuy6fDlfSTcfxjNO9s/pub?w=960&h=720)
