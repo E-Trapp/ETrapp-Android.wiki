@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=16Gc8EgmxZYpYr1XYhScKwc5TFU4uJEFYlU8eQ7MjFxI)
+![Architecture](https://docs.google.com/drawings/d/e/2PACX-1vQpD2e-FgM7cTcVPDtLHDjJnO3_za4IjMAKQfYDchGydKj7GLa-bfyc1qFhprUIzpu0bEW9RPSqKo7g/pub)
