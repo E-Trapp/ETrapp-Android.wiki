@@ -1,3 +1,21 @@
 *ETRAPP - MOCKUP*
 
-!http://i64.tinypic.com/35n0owl.png(dasddasd)!
+!http://i64.tinypic.com/35n0owl.png(CategoriesPage)!
+
+!http://i65.tinypic.com/rrjxv7.png(EventAdminPage)!
+
+!http://i64.tinypic.com/11bhkt3.png(EventPage)!
+
+!http://i67.tinypic.com/10n8f1e.png(EventUserAdminPage)!
+
+!http://i63.tinypic.com/2s11v9f.png(LoginPage)!
+
+!http://i66.tinypic.com/35jf6lu.png(MainActivity_Slide1)!
+
+!http://i68.tinypic.com/xknm0p.png(MainActivity_Slide2)!
+
+!http://i65.tinypic.com/15ogjdy.png(RegisterPage)!
+
+!http://i67.tinypic.com/rur0qv.png(SettingsActivity)!
+
+!http://i66.tinypic.com/14o0xa1.png(SettingsPage)!
