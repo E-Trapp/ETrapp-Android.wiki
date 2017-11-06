@@ -16,7 +16,7 @@
 
 ***
 
-!http://i64.tinypic.com/11bhkt3.png(EventPage)! !http://i64.tinypic.com/35n0owl.png(CategoriesPage)!
+!http://i64.tinypic.com/11bhkt3.png(EventPage)! 
 
 ***
 
@@ -24,20 +24,6 @@
 
 
 ***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 http://i66.tinypic.com/30wsh95.png(LoginPage)
