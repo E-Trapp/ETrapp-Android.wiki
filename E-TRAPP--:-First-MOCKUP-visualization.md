@@ -1,1 +1,0 @@
-!https://ibb.co/mTrT0w(CategoriesPage)!
