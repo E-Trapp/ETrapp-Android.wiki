@@ -17,6 +17,17 @@
 - ¿Hay algún impedimento en camino?
 
 # Class Day 06/11/2017
+¿Qué se hizo?
+   * Realizado las pantallas de visualización del mockup.
+   * Inicio del equipo desarollando en el mockup con la aplicación Android.
+   * Definición de los requerimientos em la herramienta Zenhub.
+   * Definición de la Arquitectura e Data Model.
+¿Qué se hará?
+   * Termino del MOCKUP en el android.
+   * Ajustes para la primera entrega del Sprint1.
+   * Ajustes de toda la documentación del Sprint1.
+¿Hay algún impedimento en camino?
+
 
 # Class Day 07/11/2017
 
