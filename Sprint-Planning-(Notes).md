@@ -1,9 +1,11 @@
 # Class Day 30/10/2017
 - What did you do last day?
 - What will you do today ?
-   * Integración de com la herramienta de Zenhub
-   * Definición de las pantallas de la aplicación
-   * Planear y definir los requerimientos para iniciar en la herramienta Zenhub.
+* Install Android Studio
+* Create Github Project
+* Install Zenhub tool extension for Chrome
+* Definición de las pantallas de la aplicación
+* Planear y definir los requerimientos para iniciar en la herramienta Zenhub.
 - Is anything in your way? blocking things?
 Unknowledge of SCRUM methodology
 
