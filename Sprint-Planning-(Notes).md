@@ -37,15 +37,15 @@
 # Class Day 07/11/2017
 
 - What did you do last day?
-  Tan: * I was managin the ZenHub issues to add, pushing and updating the issues in the board.
+# Tan: * I was managin the ZenHub issues to add, pushing and updating the issues in the board.
        * I was connect with the last version the our Application in order to finish all the issues.
        * I was helping the team to deliver the First Sprint document.
 - What will you do today ?
-  Tan: * Finish the document First Sprint document.
+# Tan: * Finish the document First Sprint document.
        * Put whole issues in the Product Backlog and separating in respect Sprints.
        * Understanding the already done in the Etrapp Aplication in order to understand the process and make the Register Screen.
 
 - Is anything in your way? blocking things?
-  Tan: * Nothing.
+# Tan: * Nothing.
 
 # Class Day 08/11/2017
