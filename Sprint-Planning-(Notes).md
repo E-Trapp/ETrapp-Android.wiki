@@ -1,4 +1,4 @@
-# Class Day 30/10/2017
+``# Class Day 30/10/2017
 - What did you do last day?
 - What will you do today ?
   * Install Android Studio
@@ -46,7 +46,7 @@
        * Understanding the already done in the Etrapp Aplication in order to understand the process and make the Register Screen.
 
 - Is anything in your way? blocking things?
-Tan: 
-    Nothing.
+`Tan: `
+    `Nothing.`
 
 # Class Day 08/11/2017
