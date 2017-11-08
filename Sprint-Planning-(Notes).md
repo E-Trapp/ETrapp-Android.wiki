@@ -46,6 +46,6 @@
        * Understanding the already done in the Etrapp Aplication in order to understand the process and make the Register Screen.
 
 - Is anything in your way? blocking things?
-###  Tan: * Nothing.
+- Tan: * Nothing.
 
 # Class Day 08/11/2017
