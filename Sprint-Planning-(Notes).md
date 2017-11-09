@@ -1,4 +1,4 @@
-``# Class Day 30/10/2017
+# Class Day 30/10/2017
 - What did you do last day?
 - What will you do today ?
   * Install Android Studio
