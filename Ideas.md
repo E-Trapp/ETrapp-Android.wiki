@@ -12,6 +12,8 @@ https://developer.android.com/reference/android/widget/LinearLayout.html
 
 Frame layout : https://developer.android.com/reference/android/widget/FrameLayout.html
 
+Relative layout : https://developer.android.com/reference/android/widget/RelativeLayout.html
+
 List View : https://developer.android.com/guide/topics/ui/layout/listview.html
 
 Adapter : https://developer.android.com/reference/android/widget/Adapter.html
