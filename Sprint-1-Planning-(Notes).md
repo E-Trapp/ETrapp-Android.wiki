@@ -1,4 +1,4 @@
-#Daily Meetings
+## Daily Meetings
 
 # Class Day 08/11/2017
 
