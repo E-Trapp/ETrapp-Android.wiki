@@ -1,10 +1,8 @@
-# Daily Meetings
-
 # FIRST WEEK
 
-## 15/11/2017
+## 15/11/2017 - Daily Meeting
 
-## 14/11/2017
+## 14/11/2017 - Daily Meeting
 
 ## 13/11/2017 - First Planning meeting
 
