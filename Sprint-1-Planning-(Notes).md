@@ -4,7 +4,7 @@
 
 This is the last sprint meeting and the release is sent to the UDL (our client) thought campus virtual to be evaluated .
 
-## Class Day 07/11/2017 - Daily Class Meetings
+## 07/11/2017 - Daily Class Meetings
 
 - What did you do last day?
 > Tan: 
