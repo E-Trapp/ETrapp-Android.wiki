@@ -3,8 +3,9 @@
 ## 08/11/2017 - Sprint Review Meeting 
 
 This is the last sprint meeting and the release is sent to the UDL (our client) thought campus virtual to be evaluated .
+* Sprint 1 release : https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.1-sprint1 
 
-## 07/11/2017 - Daily Class Meetings
+## 07/11/2017 - Daily Class Meeting
 
 - What did you do last day?
 > Tan: 
@@ -23,7 +24,7 @@ Register Screen.
 - Is anything in your way? blocking things?
 > Tan: Nothing.
 
-## 06/11/2017 - Daily Class Meetings
+## 06/11/2017 - Daily Class Meeting
 
 - What did you do last day?
    * Realizado las pantallas de visualización del mockup.
@@ -36,7 +37,7 @@ Register Screen.
    * Ajustes de toda la documentación del Sprint1.
 - Is anything in your way? blocking things?
 
-## 31/10/2017 - Daily Class Meetings
+## 31/10/2017 - Daily Class Meeting
 
 - What did you do last day?
    * Define application screens 
@@ -59,7 +60,7 @@ Register Screen.
 - Is anything in your way? blocking things?
   * Unknowledge of SCRUM methodology
 
-## 25/10/2017 - First Planning Meeting
+## 25/10/2017 - First Planning Meetin
 
 The first sprint meeting that we have done to : 
   * Sprint priorization (goal of the sprint) : Analize and evaluate product backlog and select sprint goal
