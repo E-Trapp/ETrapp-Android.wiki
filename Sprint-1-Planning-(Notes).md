@@ -49,7 +49,7 @@ Register Screen.
 
 ## 30/10/2017 - Daily Class Meetings
 - What did you do last day?
-* First mockups and list of requirements
+  * First mockups and list of requirements
 - What will you do today ?
   * Install Android Studio
   * Create Github Project
