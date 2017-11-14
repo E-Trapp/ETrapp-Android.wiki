@@ -1,10 +1,10 @@
-# Daily Class Meetings
+# Meetings
 
 ## 08/11/2017 - Sprint Review Meeting 
 
 This is the last sprint meeting and the release is sent to the UDL (our client) thought campus virtual to be evaluated .
 
-## Class Day 07/11/2017
+## Class Day 07/11/2017 - Daily Class Meetings
 
 - What did you do last day?
 > Tan: 
@@ -23,7 +23,7 @@ Register Screen.
 - Is anything in your way? blocking things?
 > Tan: Nothing.
 
-## 06/11/2017
+## 06/11/2017 - Daily Class Meetings
 
 - What did you do last day?
    * Realizado las pantallas de visualización del mockup.
@@ -36,7 +36,7 @@ Register Screen.
    * Ajustes de toda la documentación del Sprint1.
 - Is anything in your way? blocking things?
 
-## 31/10/2017
+## 31/10/2017 - Daily Class Meetings
 
 - What did you do last day?
    * Define application screens 
@@ -47,7 +47,7 @@ Register Screen.
    * Empezar a desarollar en la aplicación Android.
 - Is anything in your way? blocking things?
 
-## 30/10/2017
+## 30/10/2017 - Daily Class Meetings
 - What did you do last day?
 - What will you do today ?
   * Install Android Studio
