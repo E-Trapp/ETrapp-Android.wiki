@@ -4,11 +4,11 @@ This is an ordered list of requirements, the list is created with the client usi
 User story is a short, simple description of feature told from the perspective of the person who desires the new capability. Describes the value of functionality from a user’s perspective.User stories does not define any details of the implementation.
 User story template : As a <user,role> I want to do <something,feature> so that I can <realize something/value/benefit>
 
-As a simple user I want a new event button so that I can add events.
-As a simple user I want a profile tab so that I can add my preferences and change them.
-As a simple user maybe I don’t want to be logged so that I can be anonymous.
-As a simple user I want a search tab so that I can find new events.
-As a simple user I want a home tab so that I can discover new events.
+ As a simple user I want a new event button so that I can add events.
+ As a simple user I want a profile tab so that I can add my preferences and change them.
+ As a simple user maybe I don’t want to be logged so that I can be anonymous.
+ As a simple user I want a search tab so that I can find new events.
+ As a simple user I want a home tab so that I can discover new events.
 As a simple user I want to watch an event so that I can be aware.
 As a simple user I want to register so that I can have my registered account.
 
