@@ -83,6 +83,8 @@ The first sprint meeting that we have done to :
  The developer team will be 3 members  : Tan, Javi and Josep. 
  The team leader (first sprint) : Josep
 
+## 24/10/2017
+
 ## 23/10/2017
 
 SCRUM presentation by tutors.
