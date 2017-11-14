@@ -61,7 +61,7 @@ Register Screen.
    * Empezar a desarollar en la aplicación Android.
 - Is anything in your way? blocking things?
 
-## 30/10/2017 - Daily Class Meetings
+## 30/10/2017 - Daily Class Meeting
 - What did you do last day?
   * First mockups and list of requirements
 - What will you do today ?
@@ -73,7 +73,7 @@ Register Screen.
 - Is anything in your way? blocking things?
   * Unknowledge of SCRUM methodology
 
-## 25/10/2017 - First Planning Meetin
+## 25/10/2017 - First Planning Meeting
 
 The first sprint meeting that we have done to : 
   * Sprint priorization (goal of the sprint) : Analize and evaluate product backlog and select sprint goal
