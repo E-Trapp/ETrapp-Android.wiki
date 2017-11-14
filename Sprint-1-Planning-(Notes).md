@@ -11,9 +11,9 @@ This is the last sprint meeting and the release is sent to the UDL (our client) 
 
 - What did you do last day?
 > Tan: 
->        -I was managin the ZenHub issues to add, pushing and updating the issues in the board.
->        -I was connect with the last version the our Application in order to finish all the issues.
->        -I was helping the team to deliver the First Sprint document.
+>        -Managin the ZenHub issues to add, pushing and updating the issues in the board.
+>        -Connect with the last version the our Application in order to finish all the issues.
+>        -Helping the team to deliver the First Sprint document.
 
 > Josep:
 >        -Finish the document First Sprint document.
