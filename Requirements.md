@@ -40,7 +40,7 @@ As an administrator, I want to manage one event, so that I can make changes.
 
 As an administrator, I want to see all online users, so that I can see users status.
 
-* First Requirements 
+# First Requirements 
 
 - The user can be NOT logged in (Anonymous)
 - The user can login
