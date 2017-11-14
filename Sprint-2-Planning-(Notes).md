@@ -1,9 +1,11 @@
 # Daily Meetings
 
-## Class Day 15/11/2017
+# FIRST WEEK
 
-## Class Day 14/11/2017
+## 15/11/2017
 
-## Class Day 13/11/2017 - First Planning meeting
+## 14/11/2017
+
+## 13/11/2017 - First Planning meeting
 
 Pensar en la arquiitectura y sistema de la web
