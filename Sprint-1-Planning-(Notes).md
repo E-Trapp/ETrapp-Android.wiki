@@ -1,6 +1,6 @@
 # Daily Class Meetings
 
-## 08/11/2017
+## 08/11/2017 - Sprint Review Meeting 
 
 This is the last sprint meeting and the release is sent to the UDL (our client) thought campus virtual to be evaluated .
 
@@ -58,8 +58,8 @@ Register Screen.
 - Is anything in your way? blocking things?
   * Unknowledge of SCRUM methodology
 
-## 25/10/2017
-First Planning Meeting
+## 25/10/2017 - First Planning Meeting
+
 The first sprint meeting that we have done to : 
 Sprint priorization (goal of the sprint) : Analize and evaluate product backlog and select sprint goal
 Spring planning (backlog) : Decide how to archive sprint goal , create sprint backlog (tasks) from product backlog items (user stories/features) and estimate sprint backlog in hours.
