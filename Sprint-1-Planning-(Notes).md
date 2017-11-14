@@ -62,12 +62,12 @@ Register Screen.
 ## 25/10/2017 - First Planning Meeting
 
 The first sprint meeting that we have done to : 
-Sprint priorization (goal of the sprint) : Analize and evaluate product backlog and select sprint goal
-Spring planning (backlog) : Decide how to archive sprint goal , create sprint backlog (tasks) from product backlog items (user stories/features) and estimate sprint backlog in hours.
+  * Sprint priorization (goal of the sprint) : Analize and evaluate product backlog and select sprint goal
+  * Spring planning (backlog) : Decide how to archive sprint goal , create sprint backlog (tasks) from product backlog items (user stories/features) and estimate sprint backlog in hours.
 
-In this meeting every member of the meeting said : “ I can build that part” and we distribute the backlog tasks.
-The developer team will be 3 members  : Tan, Javi and Josep. 
-The team leader (first sprint) : Josep
+*  In this meeting every member of the meeting said : “ I can build that part” and we distribute the backlog tasks.
+ The developer team will be 3 members  : Tan, Javi and Josep. 
+ The team leader (first sprint) : Josep
 
 ## 23/10/2017
 
