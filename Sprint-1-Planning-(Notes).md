@@ -1,8 +1,8 @@
 ## Daily Meetings
 
-# Class Day 08/11/2017
+# 08/11/2017
 
-Sprint Review
+This is the last sprint meeting and the release is sent to the UDL (our client) thought campus virtual to be evaluated .
 
 # Class Day 07/11/2017
 
@@ -23,7 +23,7 @@ Register Screen.
 - Is anything in your way? blocking things?
 > Tan: Nothing.
 
-# Class Day 06/11/2017
+# 06/11/2017
 
 - What did you do last day?
    * Realizado las pantallas de visualización del mockup.
@@ -36,7 +36,7 @@ Register Screen.
    * Ajustes de toda la documentación del Sprint1.
 - Is anything in your way? blocking things?
 
-# Class Day 31/10/2017
+# 31/10/2017
 
 - What did you do last day?
    * Define application screens 
@@ -47,7 +47,7 @@ Register Screen.
    * Empezar a desarollar en la aplicación Android.
 - Is anything in your way? blocking things?
 
-# Class Day 30/10/2017
+# 30/10/2017
 - What did you do last day?
 - What will you do today ?
   * Install Android Studio
@@ -58,7 +58,7 @@ Register Screen.
 - Is anything in your way? blocking things?
   * Unknowledge of SCRUM methodology
 
-# 23/10/2017
+# 25/10/2017
 First Planning Meeting
 The first sprint meeting that we have done to : 
 Sprint priorization (goal of the sprint) : Analize and evaluate product backlog and select sprint goal
