@@ -4,7 +4,7 @@ Transformar tus eventos en texto digitalizado tiene muchas ventajas: poder consu
 
 Pero para ello, tienes que disponer de una herramienta necesarias para retransmitir comodamente … 
 
-¿Porqué e-Trapp® es mucho mejor que seguir-lo desde una web tradicional cuando hablamos de retransmitir un evento ?
+¿Porqué e-Trapp es mucho mejor que seguir-lo desde una web tradicional cuando hablamos de retransmitir un evento ?
 
 Si ya has intentado seguir algun evento minuto a minuto sabrás que no es sencillo ni  efectivo.
 Primero, tienes que buscar una web q lo retransmita en modo texto, 
@@ -17,9 +17,9 @@ Además , deberás encontrarla entre decenas de webs cuando quieras seguir un ev
 
 Conclusión: mucho tiempo perdido para una eficacia más que limitada.
 
-Con e-Trapp®, olvídate de estas limitaciones. La aplicación encuentra los eventos de tu interés, gracias a su buscador es más facil encontrar cualquier evento.
+Con e-Trapp, olvídate de estas limitaciones. La aplicación encuentra los eventos de tu interés, gracias a su buscador es más facil encontrar cualquier evento.
 
-E-Trapp® respeta la proporcionalidad de tus pantalla mobil, según el dispositivo que utilices y te muestra el evento en buena calidad sin que ocupe mucha memoria. 
+E-Trapp respeta la proporcionalidad de tus pantalla mobil, según el dispositivo que utilices y te muestra el evento en buena calidad sin que ocupe mucha memoria. 
 
 Después, puedes clasificar por tema todos tus eventos: partido futbol, reunión comercial, etc. Las encontrarás en tan sólo unos segundos simplemente abriendo la aplicación. 
 
