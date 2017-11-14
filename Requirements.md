@@ -2,6 +2,7 @@
 
 This is an ordered list of requirements, the list is created with the client using natural language.
 User story is a short, simple description of feature told from the perspective of the person who desires the new capability. Describes the value of functionality from a user’s perspective.User stories does not define any details of the implementation.
+
 User story template : As a <user,role> I want to do <something,feature> so that I can <realize something/value/benefit>
 
 As a simple user I want a new event button so that I can add events.
