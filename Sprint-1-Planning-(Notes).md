@@ -1,5 +1,7 @@
 # Meetings
 
+# THIRD WEEK 
+
 ## 08/11/2017 - Sprint Review Meeting 
 
 This is the last sprint meeting and the release is sent to the UDL (our client) thought campus virtual to be evaluated .
@@ -50,6 +52,9 @@ Register Screen.
    * Ajustes de toda la documentación del Sprint1.
 - Is anything in your way? blocking things?
 
+# SECOND WEEK 
+## 01/11/17 - All Saints' Day
+
 ## 31/10/2017 - Daily Class Meeting
 
 - What did you do last day?
@@ -73,6 +78,7 @@ Register Screen.
 - Is anything in your way? blocking things?
   * Unknowledge of SCRUM methodology
 
+# FIRST WEEK 
 ## 25/10/2017 - First Planning Meeting
 
 The first sprint meeting that we have done to : 
