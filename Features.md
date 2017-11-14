@@ -2,4 +2,4 @@
 * Retransmit an event
 * Follow an user
 * Share an event
-* Soporta un lenguaje de marcas simple
+* Soporta el lenguaje de marcas simple
