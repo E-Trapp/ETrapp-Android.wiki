@@ -49,6 +49,7 @@ Register Screen.
 
 ## 30/10/2017 - Daily Class Meetings
 - What did you do last day?
+First mockups and list of requirements
 - What will you do today ?
   * Install Android Studio
   * Create Github Project
@@ -72,7 +73,7 @@ The team leader (first sprint) : Josep
 
 SCRUM presentation by tutors.
 Concepts : Agile ,Backlog , Sprint, User stories, Milestone
-First mockups and list of requirements
+
 
 
 
