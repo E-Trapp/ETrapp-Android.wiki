@@ -2,4 +2,4 @@
 * Retransmit an event
 * Follow an user
 * Share an event
-* Soporta el lenguaje de marcas simple : ** negritas **, //cursivas//, __subrayados__.
+* Soporta el lenguaje de marcas simple : ** negritas **, //cursivas//, __ subrayados __
