@@ -13,20 +13,22 @@ This is the last sprint meeting and the release is sent to the UDL (our client) 
 >        -I was connect with the last version the our Application in order to finish all the issues.
 >        -I was helping the team to deliver the First Sprint document.
 
->Josep
->        * Finish the document First Sprint document.
+> Josep:
+>        -Finish the document First Sprint document.
 
-> Javi : 
->        *Review Code
+> Javi: 
+>        -Review Code
 
 - What will you do today ?
 > Tan:
 >        * Finish the document First Sprint document.
 >        * Put whole issues in the Product Backlog and separating in respect Sprints.
 >        * Understanding the already done in the Etrapp Aplication in order to understand the process and make the 
+
 > Josep 
 >        * Finish the document First Sprint document.
 >        * Review App Code
+
 > Javi : 
 >        * Fix Back button errors
 
