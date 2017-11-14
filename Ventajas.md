@@ -27,7 +27,7 @@ Después, puedes clasificar por tema todos tus eventos: partido futbol, reunión
 
 Por último, gracias a las funcionalidades avanzadas de la aplicación, puedes crear un solo archivo a partir de varios textos almacenados, intercambiar o eliminar eventos, asociar con otros eventos, etc.  Y podrás compartirlos con un sólo clic en las redes sociales, por E-mail o SMS.
 
-Encontrarse mal algún día o dormirse y no llegar a tiempo a clase es algo que ocurre a todos nosotros en algún punto de nuestra vida. Cuando esto pasa, hay que seguir el evento que se ha dado o esta dando aquel día por otra via digerente . Por suerte con la aplicación e-Trapp® en el Smartphone este problema tiene fácil solución.
+Encontrarse mal algún día o dormirse y no llegar a tiempo a clase es algo que ocurre a todos nosotros en algún punto de nuestra vida. Cuando esto pasa, hay que seguir el evento que se ha dado o esta dando aquel día por otra via digerente . Por suerte con la aplicación e-Trapp en el Smartphone este problema tiene fácil solución.
 
 Seguir un evento a través de la web puede resultar caótico. Formatos diferentes , no se adaptan a la pantalla de mobil
 
