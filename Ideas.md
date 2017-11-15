@@ -1,5 +1,8 @@
 Ideas placeholder
 
+Parametrització del sistema , compte d'usuari i event.
+Enllaços amb informació (?) i detall de la funcionalitat.
+
 Intro to Scrum in Under 10 Minutes
 https://www.youtube.com/watch?v=XU0llRltyFM
 
