@@ -2,7 +2,7 @@
 
 Parametrització del sistema , compte d'usuari i event.
 
-Enllaços amb informació (?) i detall de la funcionalitat.
+Enllaços amb informació (?)(+) amb el detall de la funcionalitat.
 
 Intro to Scrum in Under 10 Minutes
 https://www.youtube.com/watch?v=XU0llRltyFM
@@ -29,5 +29,5 @@ Inflater : https://developer.android.com/reference/java/util/zip/Inflater.html
 
 Fragments : https://developer.android.com/guide/components/fragments.html
 
-
+JSON example :  http://json.org/example.html
 
