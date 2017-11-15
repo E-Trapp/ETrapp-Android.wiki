@@ -91,6 +91,8 @@ The first sprint meeting that we have done to :
 
 ## 24/10/2017
 
+Talk about this methodology and how we can incorporate to our group.
+
 ## 23/10/2017
 
 SCRUM presentation by tutors.
