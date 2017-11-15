@@ -7,6 +7,9 @@ Enllaços amb informació (?) i detall de la funcionalitat.
 Intro to Scrum in Under 10 Minutes
 https://www.youtube.com/watch?v=XU0llRltyFM
 
+
+# Android development
+
 Android Developer : https://developer.android.com/
 
 Activity : https://developer.android.com/guide/components/activities.html
