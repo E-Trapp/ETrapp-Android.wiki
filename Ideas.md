@@ -1,4 +1,4 @@
-## Ideas placeholder
+### Ideas placeholder
 
 Parametrització del sistema , compte d'usuari i event.
 
