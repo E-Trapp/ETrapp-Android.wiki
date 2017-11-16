@@ -5,4 +5,5 @@
 * Roadmap
 * Release history
 * Contribute
+* [Sprint 1](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-1-Planning-(Notes))
 * Report issues
