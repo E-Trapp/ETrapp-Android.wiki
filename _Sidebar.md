@@ -1,12 +1,9 @@
-Getting started
-#Introduction
+# Getting started
+# Introduction
+# Advanced topics
+# Tutorials
+# Roadmap
+  * Release history
 
-#Advanced topics
-
-#Tutorials
-
-#Roadmap
-Release history
-
-#Contribute
-#Report issues
+# Contribute
+# Report issues
