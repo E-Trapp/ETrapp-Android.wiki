@@ -1,6 +1,7 @@
 # Meetings
+# Retrospective (Sprint 1)
 
-# THIRD WEEK 
+# 09/11/2017 THIRD WEEK 
 
 ## 08/11/2017 - Sprint Review Meeting 
 
