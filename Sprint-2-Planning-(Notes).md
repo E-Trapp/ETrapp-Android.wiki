@@ -4,11 +4,11 @@
 
 # SECOND WEEK
 
-## 22/11/2017
+## 22/11/2017 - Daily Meeting
 
-## 21/11/2017
+## 21/11/2017 - Daily Meeting
 
-## 20/11/2017
+## 20/11/2017 - Daily Meeting
 
 # FIRST WEEK
 
