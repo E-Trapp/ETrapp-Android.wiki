@@ -20,21 +20,30 @@ Last releases :
 - Branch strategy on Github development
 
 ## 21/11/2017 - Scrum Daily Meeting
+What will you do today ?
 - Data Management and shared preferences
 - Sqlite query, we need to use without internet connection?
 
 ## 20/11/2017 - Scrum Daily Meeting
+
+What did you do last day?
 - Datasource configuration
+
+What will you do today ?
 - Wildfly and JBoss Studio Developer
 - Servlets and Jsp concepts
 
 # FIRST WEEK
 
 ## 15/11/2017 - Scrum Daily Meeting
+
+What did you do last day?
 - Create the first db schema
+- New three developers roles : Web (Tan) , App (Javi) , Web and DB(Josep)
+
+What will you do today ?
 - Persistence basics in Enterprise Application Java EE
 - JDBC Thin driver
-- New three roles : Web (Tan) , App (Javi) , Web and DB(Josep)
 
 ## 14/11/2017 - Scrum Daily Meeting
 
