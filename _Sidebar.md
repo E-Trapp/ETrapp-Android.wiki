@@ -9,4 +9,5 @@
 * [Navigation Schema](https://github.com/E-Trapp/ETrapp-Android/wiki/Navigation-Schema)
 * [Requeriments](https://github.com/E-Trapp/ETrapp-Android/wiki/Requirements)
 * [Sprint 1](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-1-Planning-(Notes))
+* [Sprint 2](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-2-Planning-(Notes))
 * Report issues
