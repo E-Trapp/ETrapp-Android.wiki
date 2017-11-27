@@ -14,8 +14,10 @@ Last releases :
 - We have to specialize in one type of topics : sports for example
 
 ## 22/11/2017 - Scrum Daily Meeting
+
 What did you do last day?
 - Branch strategy on Github development
+
 What will you do today ?
 - Economics : app costs ,performance and return of investment.
 - App revenues : Free payment/Subscription/Advertising/In-app purchases 
