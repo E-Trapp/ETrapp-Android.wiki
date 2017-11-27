@@ -25,6 +25,8 @@
 ## 14/11/2017 - Daily Meeting
 
 - Create the first db schema
+- Task assignation on Kanban model
+- 
 
 ## 13/11/2017 - First Planning meeting
 
