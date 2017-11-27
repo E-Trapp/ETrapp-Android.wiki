@@ -4,7 +4,7 @@
 * [Architecture](https://github.com/E-Trapp/ETrapp-Android/wiki/General-Architecture)
 * Tutorials
 * [Database tables](https://github.com/E-Trapp/ETrapp-Android/wiki/Database-tables)
-* Release history
+* [Release history](https://github.com/E-Trapp/ETrapp-Android/wiki/Release-history)
 * [Navigation Schema](https://github.com/E-Trapp/ETrapp-Android/wiki/Navigation-Schema)
 * [Requeriments](https://github.com/E-Trapp/ETrapp-Android/wiki/Requirements)
 * [Sprint 1](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-1-Planning-(Notes))
