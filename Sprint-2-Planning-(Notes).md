@@ -9,7 +9,9 @@ Last releases :
 # SECOND WEEK
 
 ## 22/11/2017 - Daily Meeting
-- Economics : app costs , revenues,performance and return of investment.
+- Economics : app costs ,performance and return of investment.
+- App revenues : Free payment/Subscription/Advertising/In-app purchases 
+- Addressable market Share review
 - Branch strategy on Github development
 
 ## 21/11/2017 - Daily Meeting
