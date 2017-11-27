@@ -6,6 +6,7 @@
 
 ## 22/11/2017 - Daily Meeting
 - Economics : app costs , revenues,performance and return of investment.
+- Branch strategy on Github development
 
 ## 21/11/2017 - Daily Meeting
 - Data Management and shared preferences
@@ -26,7 +27,7 @@
 
 - Create the first db schema
 - Task assignation on Kanban model
-- 
+- Tan as Scrum leader
 
 ## 13/11/2017 - First Planning meeting
 
