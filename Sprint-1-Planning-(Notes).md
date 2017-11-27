@@ -1,7 +1,11 @@
 # Meetings
 # Retrospective (Sprint 1)
 
-# 09/11/2017 THIRD WEEK 
+## 09/11/2017 THIRD WEEK 
+
+This is the first sprint and we never worked together, so we had to adapt to each other.
+In this first sprint we decided to distribute the tasks according to the skills of each member of the team. 
+On next sprint we have to improve milestone report (burndown chart) and calculate better the velocity of the project to be a an organized team.
 
 ## 08/11/2017 - Sprint Review Meeting 
 
