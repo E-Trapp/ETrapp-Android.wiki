@@ -19,6 +19,7 @@ Last releases :
 - Sqlite query
 
 ## 20/11/2017 - Daily Meeting
+- Datasource configuration
 - Wildfly and JBoss Studio Developer
 - Servlets and Jsp concepts
 
