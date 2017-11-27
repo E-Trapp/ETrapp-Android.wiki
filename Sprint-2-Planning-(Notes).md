@@ -27,7 +27,7 @@ Last releases :
 
 ## 15/11/2017 - Daily Meeting
 - Create the first db schema
-- Persistence basics
+- Persistence basics in Enterprise Application Java EE
 - JDBC Thin driver
 - New three roles : Web (Tan) , App (Javi) , Web and DB(Josep)
 
