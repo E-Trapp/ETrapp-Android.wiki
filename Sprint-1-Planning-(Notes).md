@@ -1,6 +1,3 @@
-# Meetings
-# Retrospective (Sprint 1)
-
 # THIRD WEEK 
 
 ## 09/11/2017 - Retrospetive
