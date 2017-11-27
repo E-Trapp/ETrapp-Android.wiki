@@ -1,7 +1,8 @@
 27 November Second Delivery
 
-## 27/11/2017 - Sprint Review Meeting
+## 27/11/2017 - Sprint 2 Review Meeting
 
+Last releases : 
 - [Etrapp-android release v0.1-sprint2](https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.1-sprint2)
 - [Etrapp-Web release v1.0](https://github.com/E-Trapp/Etrapp-Web/releases/tag/v1.0)
 
@@ -22,15 +23,16 @@
 # FIRST WEEK
 
 ## 15/11/2017 - Daily Meeting
+- Create the first db schema
 - Persistence basics
 - JDBC Thin driver
-
+- Two : Web (Tan) , App (Javi) , Web and DB(Josep)
 
 ## 14/11/2017 - Daily Meeting
 
-- Create the first db schema
+- Tan assigned as Scrum leader
 - Task assignation on Kanban model
-- Tan as Scrum leader
+- In this Sprint we will develope the admin website and we will do new features for the app.
 
 ## 13/11/2017 - First Planning meeting
 
