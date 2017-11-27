@@ -5,7 +5,7 @@
 # SECOND WEEK
 
 ## 22/11/2017 - Daily Meeting
-- Economics
+- Economics : app costs , revenues,performance and return of investment.
 
 ## 21/11/2017 - Daily Meeting
 - Data Management and shared preferences
