@@ -42,6 +42,9 @@ What will you do today ?
 
 What did you do last day?
 - Datasource configuration
+- Focusing on Data Model
+- Focusing on Web Page (first release).
+- Focusing on Android App (new features).
 
 What will you do today ?
 - Wildfly and JBoss Studio Developer
