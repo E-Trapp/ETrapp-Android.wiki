@@ -9,9 +9,14 @@ Last releases :
 # SECOND WEEK
 
 ## 24/11/2017 - Black Friday meeting
+
+What did you do last day?
+- We have to specialize in one type of topics : sports for example
+
+What will you do today ?
 - Website design modifications
 - About how to connect WebApp and AndroidApp to the same datasource.
-- We have to specialize in one type of topics : sports for example
+
 
 ## 22/11/2017 - Scrum Daily Meeting
 
