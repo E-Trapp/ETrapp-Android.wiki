@@ -18,7 +18,7 @@ Last releases :
 
 ## 20/11/2017 - Daily Meeting
 - Wildfly and JBoss Studio Developer
-- Servlets and Jsp
+- Servlets and Jsp concepts
 
 # FIRST WEEK
 
