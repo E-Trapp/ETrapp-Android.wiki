@@ -3,7 +3,7 @@
 ## 27/11/2017 - Sprint Review Meeting
 
 - [Etrapp-android release sprint2](https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.1-sprint2)
-- Etrapp-Web release :
+- [Etrapp-Web release 1.0](https://github.com/E-Trapp/Etrapp-Web/releases/tag/v1.0)
 
 # SECOND WEEK
 
