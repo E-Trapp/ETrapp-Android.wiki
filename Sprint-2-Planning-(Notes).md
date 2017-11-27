@@ -47,8 +47,6 @@ What will you do today ?
 
 ## 13/11/2017 - First Planning meeting
 
-What did you do last day?
-Nothing
 What will you do today ?
 - Java EE concept review.
 - JBoss configuration with WildFly server.
