@@ -1,6 +1,6 @@
 27 November Second Delivery
 
-## 27/11/2017
+## 27/11/2017 - Sprint Review Meeting
 
 # SECOND WEEK
 
