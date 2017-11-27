@@ -30,6 +30,10 @@ What will you do today ?
 
 
 ## 21/11/2017 - Scrum Daily Meeting
+
+What did you do last day?
+- HelloWorldWeb
+
 What will you do today ?
 - Data Management and shared preferences
 - Sqlite query, we need to use without internet connection?
