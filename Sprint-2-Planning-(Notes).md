@@ -11,6 +11,7 @@ Last releases :
 ## 24/11/2017 - Black Friday meeting
 - Website design modifications
 - About how to connect WebApp and AndroidApp to the same datasource.
+- We have to specialize in one type of topics : sports for example
 
 ## 22/11/2017 - Scrum Daily Meeting
 - Economics : app costs ,performance and return of investment.
