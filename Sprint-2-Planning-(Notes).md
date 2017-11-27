@@ -26,7 +26,7 @@ Last releases :
 - Create the first db schema
 - Persistence basics
 - JDBC Thin driver
-- Two : Web (Tan) , App (Javi) , Web and DB(Josep)
+- New three roles : Web (Tan) , App (Javi) , Web and DB(Josep)
 
 ## 14/11/2017 - Daily Meeting
 
