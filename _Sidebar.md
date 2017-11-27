@@ -1,5 +1,6 @@
 * Getting started
 * [Introduction](https://github.com/E-Trapp/ETrapp-Android/wiki)
+* [Mockups](https://github.com/E-Trapp/ETrapp-Android/wiki/First-Mockup-Screens)
 * Advanced topics
 * Tutorials
 * Roadmap
