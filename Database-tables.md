@@ -1,5 +1,5 @@
 - [AUTHOR] E-trapp team
-- [DATE WRITTEN]: 2017-11-15
+- [DATE WRITTEN] 2017-11-15
 - [INFO] First DataModel the ETrapp Application.
 - Creation the Table Models on the PostGreeSql Database.
 - [Modifications]
