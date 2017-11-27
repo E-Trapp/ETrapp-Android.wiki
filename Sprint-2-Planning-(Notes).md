@@ -38,12 +38,18 @@ Last releases :
 
 ## 14/11/2017 - Scrum Daily Meeting
 
+What did you do last day?
 - Tan assigned as Scrum master / Project Manager
 - Task assignation on Kanban model
+
+What will you do today ?
 - In this Sprint we will develope the admin website and we will do new features for the app.
 
 ## 13/11/2017 - First Planning meeting
 
+What did you do last day?
+Nothing
+What will you do today ?
 - Java EE concept review.
 - JBoss configuration with WildFly server.
 - Agregate 2nd tasks to zenhub.
