@@ -5,6 +5,6 @@
 * Roadmap
 * Release history
 * Contribute
-* [Requeriments](https://github.com/E-Trapp/ETrapp-Android/wiki/Requeriemnts)
+* [Requeriments](https://github.com/E-Trapp/ETrapp-Android/wiki/Requirements)
 * [Sprint 1](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-1-Planning-(Notes))
 * Report issues
