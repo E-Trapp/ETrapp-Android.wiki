@@ -20,7 +20,7 @@ Last releases :
 
 ## 21/11/2017 - Daily Meeting
 - Data Management and shared preferences
-- Sqlite query
+- Sqlite query, we need to use without internet connection?
 
 ## 20/11/2017 - Daily Meeting
 - Datasource configuration
