@@ -1,7 +1,9 @@
 # Meetings
 # Retrospective (Sprint 1)
 
-## 09/11/2017 THIRD WEEK 
+# THIRD WEEK 
+
+## 09/11/2017 - Retrospetive
 
 This is the first sprint and we never worked together, so we had to adapt to each other.
 In this first sprint we decided to distribute the tasks according to the skills of each member of the team. 
