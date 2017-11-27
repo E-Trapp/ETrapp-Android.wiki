@@ -1,5 +1,15 @@
 27 November Second Delivery
 
+## 27/11/2017
+
+# SECOND WEEK
+
+## 22/11/2017
+
+## 21/11/2017
+
+## 20/11/2017
+
 # FIRST WEEK
 
 ## 15/11/2017 - Daily Meeting
