@@ -1,6 +1,7 @@
 * Getting started
 * [Introduction](https://github.com/E-Trapp/ETrapp-Android/wiki)
 * [Mockups](https://github.com/E-Trapp/ETrapp-Android/wiki/First-Mockup-Screens)
+* [Architecture](https://github.com/E-Trapp/ETrapp-Android/wiki/General-Architecture)
 * Advanced topics
 * Tutorials
 * [Database tables](https://github.com/E-Trapp/ETrapp-Android/wiki/Database-tables)
