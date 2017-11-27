@@ -30,7 +30,7 @@ Last releases :
 
 ## 14/11/2017 - Daily Meeting
 
-- Tan assigned as Scrum leader
+- Tan assigned as Scrum master / Project Manager
 - Task assignation on Kanban model
 - In this Sprint we will develope the admin website and we will do new features for the app.
 
