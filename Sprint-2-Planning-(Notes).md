@@ -12,30 +12,30 @@ Last releases :
 - Website design modifications
 - About how to connect WebApp and AndroidApp to the same datasource.
 
-## 22/11/2017 - Daily Meeting
+## 22/11/2017 - Scrum Daily Meeting
 - Economics : app costs ,performance and return of investment.
 - App revenues : Free payment/Subscription/Advertising/In-app purchases 
 - Addressable market Share review
 - Branch strategy on Github development
 
-## 21/11/2017 - Daily Meeting
+## 21/11/2017 - Scrum Daily Meeting
 - Data Management and shared preferences
 - Sqlite query, we need to use without internet connection?
 
-## 20/11/2017 - Daily Meeting
+## 20/11/2017 - Scrum Daily Meeting
 - Datasource configuration
 - Wildfly and JBoss Studio Developer
 - Servlets and Jsp concepts
 
 # FIRST WEEK
 
-## 15/11/2017 - Daily Meeting
+## 15/11/2017 - Scrum Daily Meeting
 - Create the first db schema
 - Persistence basics in Enterprise Application Java EE
 - JDBC Thin driver
 - New three roles : Web (Tan) , App (Javi) , Web and DB(Josep)
 
-## 14/11/2017 - Daily Meeting
+## 14/11/2017 - Scrum Daily Meeting
 
 - Tan assigned as Scrum master / Project Manager
 - Task assignation on Kanban model
