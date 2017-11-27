@@ -5,14 +5,22 @@
 # SECOND WEEK
 
 ## 22/11/2017 - Daily Meeting
+- Economics
 
 ## 21/11/2017 - Daily Meeting
+- Data Management and shared preferences
+- Sqlite query
 
 ## 20/11/2017 - Daily Meeting
+- Wildfly and JBoss Studio Developer
+- Servlets and Jsp
 
 # FIRST WEEK
 
 ## 15/11/2017 - Daily Meeting
+- Persistence basics
+- JDBC Thin driver
+
 
 ## 14/11/2017 - Daily Meeting
 
