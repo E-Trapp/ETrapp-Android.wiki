@@ -3,6 +3,7 @@
 * [Mockups](https://github.com/E-Trapp/ETrapp-Android/wiki/First-Mockup-Screens)
 * Advanced topics
 * Tutorials
+* [Database tables](https://github.com/E-Trapp/ETrapp-Android/wiki/Database-tables)
 * Roadmap
 * Release history
 * Contribute
