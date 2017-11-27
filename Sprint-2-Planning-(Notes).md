@@ -8,6 +8,10 @@ Last releases :
 
 # SECOND WEEK
 
+## 24/11/2017 - Black Friday meeting
+- Website design modifications
+- About how to connect WebApp and AndroidApp to the same datasource.
+
 ## 22/11/2017 - Daily Meeting
 - Economics : app costs ,performance and return of investment.
 - App revenues : Free payment/Subscription/Advertising/In-app purchases 
