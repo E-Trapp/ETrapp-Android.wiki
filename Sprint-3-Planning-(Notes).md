@@ -1,4 +1,22 @@
-27 November Second Delivery
+12 December Third Delivery
 
-## 27/11/2017 - Sprint 2 Review Meeting
+## 12/11/2017 - Sprint 2 Review Meeting
 
+## 11/12/2017 - Scrum Daily Meeting
+
+## 06/12/2017 - Spain Constitution Day
+
+## 05/12/2017 - Scrum Daily Meeting
+
+## 04/12/2017 - Scrum Daily Meeting
+
+## 29/11/2017 - Scrum Daily Meeting
+
+What did you do last day?
+- Javi assigned as Scrum master / Project Manager
+- Task assignation on Kanban model
+
+What will you do today ?
+- In this Sprint we will improve admin website and we will do new features for the app.
+
+## 28/11/2017 - First Planning meeting
