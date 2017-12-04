@@ -10,6 +10,8 @@ Last releases :
 
 ## 04/12/2017 - Scrum Daily Meeting
 
+What did you do last day?
+Change IDE : JBoss dev studio > IntelliJ IDEA Ultimate - 2017.2.6
 ## 29/11/2017 - Scrum Daily Meeting
 
 What did you do last day?
@@ -17,6 +19,8 @@ What did you do last day?
 - Task assignation on Kanban model
 
 What will you do today ?
-- In this Sprint we will improve admin website and we will do new features for the app.
+- Servlets on Java EE projects : doGet,doPost
+- New postgreSQL database on Heroku DB. 
 
 ## 28/11/2017 - First Planning meeting
+- In this Sprint we will improve admin website and we will do new features for the app.
