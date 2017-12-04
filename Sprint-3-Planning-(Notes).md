@@ -15,8 +15,8 @@ What did you do last day?
 - Update web server : [Wildfly](http://wildfly.org/) 10 > 11
 - Talk about APIs : [Apiary.io](https://apiary.io/) , [Retrofit](http://square.github.io/retrofit/) , Postman , [ElasticSearch](https://www.elastic.co/products/elasticsearch)
 - Docs for the eTrapp API can be found here: [API Docs](https://etrapp.docs.apiary.io)
+
 What will you do today ?
--
 
 ## 29/11/2017 - Scrum Daily Meeting
 
