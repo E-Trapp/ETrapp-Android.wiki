@@ -11,10 +11,10 @@ Last releases :
 ## 04/12/2017 - Scrum Daily Meeting
 
 What did you do last day?
-- Change Web IDE : [Red Hat JBoss Developer Studio](https://developers.redhat.com/products/devstudio) 11 > [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) 2017.2.6
+- Change eTrapp-Web IDE : [Red Hat JBoss Developer Studio](https://developers.redhat.com/products/devstudio) 11 > [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) 2017.2.6
 - Update web server : [Wildfly](http://wildfly.org/) 10 > 11
 - Talk about APIs : [Apiary.io](https://apiary.io/) , [Retrofit](http://square.github.io/retrofit/) , Postman , [ElasticSearch](https://www.elastic.co/products/elasticsearch)
-
+- Docs for the eTrapp API can be found here: [API Docs](https://etrapp.docs.apiary.io)
 What will you do today ?
 -
 
