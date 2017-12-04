@@ -11,7 +11,9 @@ Last releases :
 ## 04/12/2017 - Scrum Daily Meeting
 
 What did you do last day?
-Change IDE : JBoss dev studio > IntelliJ IDEA Ultimate - 2017.2.6
+- Change IDE : Red Hat JBoss Developer Studio 11 > IntelliJ IDEA Ultimate 2017.2.6
+What will you do today ?
+-
 ## 29/11/2017 - Scrum Daily Meeting
 
 What did you do last day?
