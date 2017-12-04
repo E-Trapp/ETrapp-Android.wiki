@@ -12,7 +12,7 @@ Last releases :
 
 What did you do last day?
 - Change IDE : Red Hat JBoss Developer Studio 11 > IntelliJ IDEA Ultimate 2017.2.6
-- Update web server : Wildfly 10 > 11
+- Update web server : [Wildfly](http://wildfly.org/) 10 > 11
 - Talk about APIs : [Apiary.io](https://apiary.io/) , [Retrofit](http://square.github.io/retrofit/) , Postman , [ElasticSearch](https://www.elastic.co/products/elasticsearch)
 
 What will you do today ?
