@@ -17,7 +17,8 @@ What did you do last day?
 - Docs for the eTrapp API can be found here: [API Docs](https://etrapp.docs.apiary.io)
 
 What will you do today ?
-- Install new server alumnes-grp02.udl.cat
+- Install postgreSQL10 on UDL server alumnes-grp02.udl.cat
+- Migration database from Heroku to UDL server
 
 ## 29/11/2017 - Scrum Daily Meeting
 
