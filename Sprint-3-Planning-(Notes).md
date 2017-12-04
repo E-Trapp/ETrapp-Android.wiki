@@ -17,6 +17,7 @@ What did you do last day?
 - Docs for the eTrapp API can be found here: [API Docs](https://etrapp.docs.apiary.io)
 
 What will you do today ?
+- Install new server alumnes-grp02.udl.cat
 
 ## 29/11/2017 - Scrum Daily Meeting
 
