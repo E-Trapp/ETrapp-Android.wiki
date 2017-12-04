@@ -12,6 +12,10 @@ Last releases :
 
 What did you do last day?
 - Change IDE : Red Hat JBoss Developer Studio 11 > IntelliJ IDEA Ultimate 2017.2.6
+- Update web server : Wildfly 10 > 11
+- Talk about API : Apiary.io , Retrofit , Postman
+
+
 What will you do today ?
 -
 ## 29/11/2017 - Scrum Daily Meeting
