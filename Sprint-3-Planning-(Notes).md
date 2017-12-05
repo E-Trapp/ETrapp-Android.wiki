@@ -8,6 +8,10 @@ Last releases :
 
 ## 05/12/2017 - Scrum Daily Meeting
 
+What did you do last day?
+- Webservice theorical concepts :  SOAP,RESTful
+
+What will you do today ?
 ## 04/12/2017 - Scrum Daily Meeting
 
 What did you do last day?
@@ -17,8 +21,10 @@ What did you do last day?
 - Docs for the eTrapp API can be found here: [API Docs](https://etrapp.docs.apiary.io)
 
 What will you do today ?
-- Install postgreSQL10 on UDL server alumnes-grp02.udl.cat
-- Migration database from Heroku to UDL server
+- Connect to UDL server alumnes-grp02.udl.cat with CentOS Proxmox
+- Install postgreSQL10 on UDL server.
+- Try to migrate etrapp database from Heroku to the new UDL server
+
 
 ## 29/11/2017 - Scrum Daily Meeting
 
