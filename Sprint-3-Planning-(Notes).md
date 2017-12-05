@@ -37,4 +37,6 @@ What will you do today ?
 - New postgreSQL database on Heroku DB. 
 
 ## 28/11/2017 - First Planning meeting
+What will you do today ?
 - In this Sprint we will improve admin website and we will do new features for the app.
+- Android Location (maps)
