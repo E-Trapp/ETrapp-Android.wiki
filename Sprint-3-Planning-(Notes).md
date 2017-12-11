@@ -7,7 +7,7 @@ Last releases :
 ## 06/12/2017 - Spain Constitution Day
 
 ## 05/12/2017 - Scrum Daily Meeting
-- Configure Firebase
+- Configure Firebase notifications
 
 What did you do last day?
 - Webservice theorical concepts :  SOAP,RESTful
