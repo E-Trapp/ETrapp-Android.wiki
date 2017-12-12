@@ -47,7 +47,7 @@ What did you do last day?
 - Task assignation on Kanban model
 
 What will you do today ?
-- Servlets on Java EE projects : doGet,doPost
+- Servlets on [Java EE](https://www.oracle.com/es/java/technologies/java-ee.html) projects : doGet,doPost
 - New postgreSQL database on [Heroku DB](https://www.heroku.com/postgres). 
 
 ## 28/11/2017 - First Planning meeting
