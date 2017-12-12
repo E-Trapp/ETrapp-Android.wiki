@@ -22,8 +22,8 @@ What will you do today ?
 What did you do last day?
 - Change eTrapp-Web IDE : [Red Hat JBoss Developer Studio](https://developers.redhat.com/products/devstudio) 11 > [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) 2017.2.6
 - Update web server : [Wildfly](http://wildfly.org/) 10 > 11
-- Talk about APIs : [Apiary.io](https://apiary.io/) , [Retrofit](http://square.github.io/retrofit/) , [Postman](https://www.getpostman.com) , [ElasticSearch](https://www.elastic.co/products/elasticsearch), Algolia , Realm, SQLite
-Talk about databases: PostgreSQL , SQLite , [Realm db](https://realm.io/products/realm-database)
+- Talk about APIs : [Apiary.io](https://apiary.io/) , [Retrofit](http://square.github.io/retrofit/) , [Postman](https://www.getpostman.com) , [ElasticSearch](https://www.elastic.co/products/elasticsearch), Algolia
+- Talk about databases: PostgreSQL , SQLite , [Realm db](https://realm.io/products/realm-database),Firebase
 - Docs for the eTrapp API can be found here: [API Docs](https://etrapp.docs.apiary.io)
 
 What will you do today ?
