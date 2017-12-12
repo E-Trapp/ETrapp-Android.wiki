@@ -23,12 +23,12 @@ What did you do last day?
 - Change eTrapp-Web IDE : [Red Hat JBoss Developer Studio](https://developers.redhat.com/products/devstudio) 11 > [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/) 2017.2.6
 - Update web server : [Wildfly](http://wildfly.org/) 10 > 11
 - Talk about APIs : [Retrofit](http://square.github.io/retrofit/) , [Postman](https://www.getpostman.com) , [ElasticSearch](https://www.elastic.co/products/elasticsearch), Algolia
-- Talk about databases: PostgreSQL , SQLite , [Realm db](https://realm.io/products/realm-database),Firebase
+- Talk about databases: PostgreSQL , [SQLite](https://www.sqlite.org) , [Realm db](https://realm.io/products/realm-database),Firebase
 - Docs for the eTrapp API can be found here on [Apiary - etrapp API Docs](https://etrapp.docs.apiary.io)
 
 What will you do today ?
 - Connect to UDL server alumnes-grp02.udl.cat on virtualization server [CentOS Proxmox](https://www.proxmox.com)
-- Install postgreSQL10 on UDL server.
+- Install [postgreSQL10](https://www.postgresql.org) on UDL server.
 - Try to migrate etrapp database from Heroku to the new UDL server, but ports are closed and we can not access from out the university.
 
 
