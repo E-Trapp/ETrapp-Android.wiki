@@ -6,6 +6,7 @@ Last releases : [Release 0.2](https://github.com/E-Trapp/ETrapp-Android/releases
 
 - Categories structure for general events
 - Event comments as tabs (fragments) 
+
 What did you do last day?
 - Reconfigure 3 databases : Postgresql, Firebase , Algolia
 
