@@ -40,9 +40,10 @@ What did you do last day?
 
 What will you do today ?
 - Servlets on Java EE projects : doGet,doPost
-- New postgreSQL database on Heroku DB. 
+- New postgreSQL database on [Heroku DB](https://www.heroku.com/postgres). 
 
 ## 28/11/2017 - First Planning meeting
 What will you do today ?
-- In this Sprint we will improve admin website and we will do new features for the app.
+- In this Sprint we will new features for the app and improve admin website.
+- Concrete the application : categories
 - Android Location (maps)
