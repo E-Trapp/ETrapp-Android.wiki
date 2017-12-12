@@ -29,7 +29,7 @@ What did you do last day?
 What will you do today ?
 - Connect to UDL server alumnes-grp02.udl.cat with CentOS Proxmox
 - Install postgreSQL10 on UDL server.
-- Try to migrate etrapp database from Heroku to the new UDL server
+- Try to migrate etrapp database from Heroku to the new UDL server, but ports are closed and we can not access from out the university.
 
 
 ## 29/11/2017 - Scrum Daily Meeting
