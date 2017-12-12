@@ -27,7 +27,7 @@ What did you do last day?
 - Docs for the eTrapp API can be found here on [Apiary - etrapp API Docs](https://etrapp.docs.apiary.io)
 
 What will you do today ?
-- Connect to UDL server alumnes-grp02.udl.cat with CentOS Proxmox
+- Connect to UDL server alumnes-grp02.udl.cat on virtualization server [CentOS Proxmox](https://www.proxmox.com)
 - Install postgreSQL10 on UDL server.
 - Try to migrate etrapp database from Heroku to the new UDL server, but ports are closed and we can not access from out the university.
 
