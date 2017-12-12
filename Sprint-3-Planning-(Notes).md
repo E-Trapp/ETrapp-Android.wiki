@@ -3,6 +3,9 @@
 ## 12/11/2017 - Sprint 2 Review Meeting
 Last releases :
 ## 11/12/2017 - Scrum Daily Meeting
+-Install Algoria search
+What did you do last day?
+-Configure 3 databases : Postgresql, Firebase , Algolia
 
 ## 06/12/2017 - Spain Constitution Day
 
