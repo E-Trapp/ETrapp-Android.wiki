@@ -3,7 +3,7 @@
 ## 12/11/2017 - Sprint 2 Review Meeting
 Last releases : 
 - [Etrapp-Android release v0.2-sprint3](https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.2-sprint3)
-- [Etrapp-Web release v0.2-sprint3]https://github.com/E-Trapp/ETrapp-Web/releases/tag/v0.2-sprint3
+- [Etrapp-Web release v0.2-sprint3](https://github.com/E-Trapp/ETrapp-Web/releases/tag/v0.2-sprint3)
 ## 11/12/2017 - Scrum Daily Meeting
 
 - Categories structure for general events design
