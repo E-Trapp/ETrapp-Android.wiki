@@ -4,6 +4,8 @@
 Last releases : [Release 0.2](https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.2-sprint3)
 ## 11/12/2017 - Scrum Daily Meeting
 
+- Categories structure for general events
+- Event comments as tabs (fragments) 
 What did you do last day?
 - Reconfigure 3 databases : Postgresql, Firebase , Algolia
 
