@@ -1,1 +1,1 @@
-We hope you enjoy E-trapp as much as we enjoy coding it.
+We hope you enjoy E-trapp as much as we enjoy building it.
