@@ -4,10 +4,10 @@ E-trapp is a free track event application that supports several languages. Runni
 
 ![](https://drive.google.com/open?id=1DQMVxP-fOVVE_89C3zn62TJ5tCl1AmeS)
 
-E-trapp is a multiplatform application used for the reproduction of events via retransmission (streaming) in text format (textstreaming / TXTStreaming)
+E-trapp is a multiplatform application used for the reproduction of events by streaming (retransmission) in text format (textstreaming / TXTStreaming)
 
-The retransmission (in English streaming, also called transmission, streaming, continuous reading, continuous broadcast or continuous download) is the digital distribution of multimedia content (from text and images, to animation, sound, video, etc.) through from a computer network, so that the user uses the product while downloading. The word retransmission refers to a continuous current that flows without interruption, and usually to the diffusion of audio or video but in our application it is text.
+Streaming , also called retransmission,transmission, streaming, continuous reading, continuous broadcast or continuous download) is the digital distribution of multimedia content (from text and images, to animation, sound, video, etc.) through from a computer network, so that the user uses the product while downloading. The word retransmission refers to a continuous current that flows without interruption, and usually to the diffusion of audio or video but in our application it is text.
 
-The bandwidth to use our services is minimal, since basically text is relayed. A 10 kbit / s Internet connection is sufficient.
+The bandwidth to use our services is minimal, since basically text is relayed. A 10 kbit / s Internet connection is enought.
 
  Text files can be played on demand, as if they were on the user's hard drive. Events are stored in the software cache to avoid consuming more bandwidth by repeating the events over and over again.
