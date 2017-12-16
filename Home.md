@@ -2,6 +2,7 @@ Welcome to the ETrapp-Android wiki!
 
 E-trapp is a free track event application that supports several languages. Running in the Android environment, its use is governed by GPL License.
 
+<img src="https://drive.google.com/uc?export=view&id=1DQMVxP-fOVVE_89C3zn62TJ5tCl1AmeS" height="200">
 
 ![](https://drive.google.com/uc?export=view&id=1DQMVxP-fOVVE_89C3zn62TJ5tCl1AmeS)
 
