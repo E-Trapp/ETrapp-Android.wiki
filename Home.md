@@ -4,7 +4,7 @@ E-trapp is a free track event application that supports several languages. Runni
 
 <a href="https://drive.google.com/uc?export=view&id=1DQMVxP-fOVVE_89C3zn62TJ5tCl1AmeS">
 <img src="https://drive.google.com/uc?export=view&id=1DQMVxP-fOVVE_89C3zn62TJ5tCl1AmeS" height="500" title="Click for the larger version.">
-</a>
+</a><br>
 
 E-trapp is a multiplatform application used for the reproduction of events by streaming (retransmission) in text format (textstreaming / TXTStreaming)
 
