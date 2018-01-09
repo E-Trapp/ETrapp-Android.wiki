@@ -10,6 +10,7 @@ Last releases :
 - We decided to do a new Sprint 5 to arrange sprint4 issues.
 
 ## 03/01/2018 - Scrum Daily Meeting
+- api categories : etrapp-server/v1/categories , Controllers > CategoryController,Model > Category
 
 ## 02/01/2018 - Scrum Daily Meeting
 
