@@ -11,14 +11,14 @@ Last releases :
 
 ## 03/01/2018 - Scrum Daily Meeting
 - api categories : etrapp-server/v1/categories , Controllers > CategoryController,Model > Category
+- Add Events from the API
+- Change E-trapp icon launcher
 
 ## 02/01/2018 - Scrum Daily Meeting
 - Open an event searched from Search screen
 - Fragment Offline Mode
 
 ## 01/01/2018 - First Year Day
-- Add Events from the API
-- Change E-trapp icon launcher
 
 ## 27/12/2017 - Scrum Daily Meeting
 
