@@ -2,8 +2,8 @@
 
 ## 09/01/2017 - Sprint 4 Review Meeting
 Last releases : 
-- [Etrapp-Android release v0.2-sprint4](https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.2-sprint3)
-- [Etrapp-Web release v0.2-sprint4](https://github.com/E-Trapp/ETrapp-Web/releases/tag/v0.2-sprint3)
+- [Etrapp-Android release v0.2-sprint4](https://github.com/E-Trapp/ETrapp-Android/releases/tag/v0.3-sprint4)
+- [Etrapp-Web release v0.2-sprint4](https://github.com/E-Trapp/ETrapp-Web/releases/tag/v0.3-sprint4)
 
 ## 08/01/2018 - Previous Sprint 4 Meeting
 18:00 - 24:00 Edifici Polivalent
