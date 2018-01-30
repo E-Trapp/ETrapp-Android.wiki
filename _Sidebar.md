@@ -12,7 +12,7 @@
 * [Sprint 2](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-2-Planning-(Notes))
 * [Sprint 3](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-3-Planning-(Notes))
 * [Sprint 4](https://github.com/E-Trapp/ETrapp-Android/wiki/Sprint-4-Planning-(Notes))
-* [Sprint 5]()
+* Sprint 5
 * [Screenshots App](https://github.com/E-Trapp/ETrapp-Android/wiki/Screenshots-Sprint3)
 * [Screenshots WebAdmin](https://github.com/E-Trapp/ETrapp-Android/wiki/Screenshots-Sprint3-Web)
 * [Android Code](https://github.com/E-Trapp/ETrapp-Android)
